@@ -1,0 +1,8 @@
+Loan_ID,Borrower_Name,Principal_Balance,Escrow_Balance,Delinquency_Days,Status
+1008291,John Doe,245000.00,3200.50,0,Current
+1008292,Jane Smith,310500.75,-450.00,45,Escrow Shortage
+1008293,Robert Brown,185000.00,1200.00,0,Current
+1008294,Emily White,420000.00,-1150.25,90,Delinquent
+1008295,Michael Green,195400.50,2850.00,15,Grace Period
+1008296,Sarah Connor,275000.00,4100.00,0,Current
+1008297,David Miller,360200.00,-320.10,60,Escrow Shortage
